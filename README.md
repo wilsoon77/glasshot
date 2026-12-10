@@ -2,7 +2,22 @@
 
 Herramienta local, ligera y minimalista de captura de pantalla y anotacion para Windows, construida con **Tauri v2 (Rust + TypeScript/Canvas)** y una barra flotante estilo **Liquid Glass**.
 
-![Ejemplo de PNG exportado con Glasshot](demo-output/glasshot-verified-export.png)
+## Descarga directa (Windows x64)
+
+- **Instalador Windows (`.exe`, 1.33 MB):** [Glasshot_0.1.0_x64-setup.exe](releases/Glasshot_0.1.0_x64-setup.exe)
+
+## Demo visual
+
+### 1. Editor en vivo con barra flotante Liquid Glass
+Seleccion de area con dimensiones en vivo (`W × H px`), herramientas flotantes estilo Liquid Glass, difuminado gaussiano, pixelado, flechas, numerales secuenciales `1, 2, 3`, resaltador, rectangulo y texto:
+
+![Editor de Glasshot con barra flotante Liquid Glass](demo-output/editor-liquid-glass.png)
+
+### 2. Comparativa: captura original vs. PNG exportado
+
+| Antes (captura original con datos privados) | Despues (PNG exportado con blur, pixelado y anotaciones) |
+| :---: | :---: |
+| ![Captura original](demo-output/sample-input.png) | ![PNG exportado por Glasshot](demo-output/glasshot-verified-export.png) |
 
 ## Caracteristicas principales
 
